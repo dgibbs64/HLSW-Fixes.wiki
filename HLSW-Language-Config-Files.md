@@ -56,15 +56,16 @@ In the language file only modify the <code>['Translation']</code>. It is set to 
 
 e.g.
 
-<pre>
+```
 ['IDS_UNSPECIFIED'] = {
 	['English'] = "Unspecified";
 	['Translation'] = "Nicht angegeben";	// <--- Modify only the double quoted string
 };
-</pre>
+```
 
-=== Keep special strings in translation ===
-In the english translation are sometimes special strings embedded that must be kept in the translation (in correct order).
+Keep special strings in translation
+-------------------------------------
+In the English translation are sometimes special strings embedded that must be kept in the translation (in correct order).
 
 {| {{Prettytable}}
 ! Type
@@ -73,7 +74,7 @@ In the english translation are sometimes special strings embedded that must be k
 | print format
 | Any pattern starting with % and ending with s, d, u, x, X are printf formatations. %% is convertert to %. It is also important not to change the order. If the printf pattern are not correct HLSW could crash processing the text.<br>
 Examples: <code>%s</code>, <code>%d</code>, <code>%04X</code><br>
-e.g the english text <code>"(%s next)"</code> for the next map is translated to <code>"(%s nächster)"</code>in german.
+e.g the english text <code>"(%s next)"</code> for the next map is translated to <code>"(%s nächster)"</code>in German.
 |- 
 | Tabulator and line feed
 | <code>\n</code>, <code>\r\n</code>, <code>\t</code>
