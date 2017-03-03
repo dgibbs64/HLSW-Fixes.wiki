@@ -24,74 +24,75 @@ Rcon Information
 ================
 The rcon information consists of following keys. Grey keys keep internal information that are only useful for HLSW developers.
 
-```['RconProtocol'] ```
+``` ['RconProtocol'] ```
 
 The rcon protocol used.
 
-```['bRconQueue'] ```
+``` ['bRconQueue'] ```
   
 If the rcon queue is enabled HLSW waits 100ms until it sends the next rcon command.
 
-```['bSecondPortRcon']```
+``` ['bSecondPortRcon'] ```
   
 Rcon uses connect port and not query port.
 
-```['bBanIP']```
+``` ['bBanIP'] ```
   
 Ban by ip is supported
 
-```['bBanID']```
+``` ['bBanID'] ```
   
 Ban by id is supported
 
-```['bBanTime']```
+``` ['bBanTime'] ```
  
 A ban time can be specified for each ban.
 
-```['bBanSave']```
+``` ['bBanSave'] ```
   
 The ban list can be saved and reload.
 
-```['bUsername']```
+``` ['bUsername'] ```
 
 For login a user name is needed.
 
-```['bExtraPort']```
+``` ['bExtraPort'] ```
 
 Rcon port can be change. User must specify an extra rcon port.
 
-```['bUTF8']```
+``` ['bUTF8'] ```
 
 Rcon protocol uses utf8 instead of ascii.
 
-```['PermBanTime']```
+``` ['PermBanTime'] ```
  
 BanTime value that is used for permanent ban.
 
-```['BanTimeMult']```
+``` ['BanTimeMult'] ```
 
 BanTime multiplier to calculate the ban time in seconds.
-```['Command']```
+
+``` ['Command'] ```
 
 Command contains a list of game independent rcon command the rcon type supports. On the left side is the name of the game independent rcon command and on the right the rcon command that is send to the server. E.g. is someone enters "/listplayers" in the rcon console HLSW looks at this list for “listplayers” and correct rcon request for the game.
 
-```['PlayerRightClickMenu']```
+``` ['PlayerRightClickMenu'] ```
 
 PlayerRightClickMenu can be used to specify the rcon part of popup menu that is displayed if you right click on a player in the player list. It contains an array of menu items.
 
-```ARRAY (Menu Items)```
+``` ARRAY (Menu Items) ```
 
 Each menu item can be a normal item or a popup. A menu item is a popup if the Popup value exists.
 
-```['Type']```
+``` ['Type'] ```
 
 Optional value to change the type of the menu item. If no type is specified the command is executed as rcon command. If type is “URL” a browser windows is opened navigating to the URL specified by command. This value has been added in v1.3.0.
 
-```['Text']```
+``` ['Text'] ```
 
 Text that is displayed in menu.
 
-```['Command']```
+``` ['Command'] ```
 
 The rcon command that is sent to the server. You can use \[\[HLSW Tags\#Player specific tags|Pl
 
