@@ -6,14 +6,8 @@ All configs follow the same set of rules. The format rules can be found here [[C
 
 == Files ==
 
-{| align=center {{Prettytable}}
-! File
-! Description
-! Documentation Status
-|-
-| [[Games.cfg]]
-| The main configuration file that contains a huge table of all games.
-| Documented
+File Description Documentation Status
+[[Games.cfg]]|The main configuration file that contains a huge table of all games.| Documented
 |-
 | [[AddOns.cfg]]
 | This file contains information about all AddOns, Anti-Cheat Tools and Rankings that are displayed in server details of one server.
