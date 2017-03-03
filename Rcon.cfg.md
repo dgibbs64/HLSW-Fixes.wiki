@@ -22,7 +22,7 @@ Syntax
 ```
 Rcon Information
 ================
-The rcon information consists of following keys. <span style="color:gray">Grey keys</span> keep internal information that are only useful for HLSW developers.
+The rcon information consists of following keys. Grey keys keep internal information that are only useful for HLSW developers.
 
 ```['RconProtocol']```
 
