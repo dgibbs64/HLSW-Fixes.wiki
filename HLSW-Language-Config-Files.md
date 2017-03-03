@@ -1,6 +1,6 @@
 Description
 ============
-The language files are located at <code>cfg/language</code> and contain translations of HLSW to other languages. In principle there exists for every string two field: the original english text and the translated text. HLSW uses only the translated text if the english text in the config file is equivalent to the english text stored in HLSW. So it is no problem to run HLSW with outdated language files.
+The language files are located at <code>cfg/language</code> and contain translations of HLSW to other languages. In principle there exists for every string two field: the original English text and the translated text. HLSW uses only the translated text if the English text in the config file is equivalent to the English text stored in HLSW. So it is no problem to run HLSW with outdated language files.
 
 HLSW must be restarted that language changes take affect.
 
@@ -14,14 +14,14 @@ The language files follow a specific naming convention:
 
 The <b>lanid</b> is the primary language identifier and <b>sublanid</b> the sublanguage identifier. Both values are hexadecimal coded. See [http://msdn2.microsoft.com/en-us/library/ms776294.aspx] for a complete list of lanid/sublanid pairs and their meaning.
 
-The <b>name</b> parameter is ignored by HLSW and is for conveniece to know which file contains which language.
+The <b>name</b> parameter is ignored by HLSW and is for convenience to know which file contains which language.
 
 Creating a new language
 =============================
-# Find out the primary and sublanguage identifier of the language. See [http://msdn2.microsoft.com/en-us/library/ms776294.aspx here] for a complete list of supported languages.
-# <code>09-01 English (United States).cfg</code> is an empty language file and can be used as template. Copy this file to your new language file. See the previous section for more details about the file naming.
-# Start HLSW. If the file naming is correct your language should be listed at Settings -> Settings... -> Misc -> Language.
-# Now you can start translating all english text in your new language file. Simple replace all <code>undef</code> patterns by your translated string. Don't change anything else in the file. You can start translating the main menu (['Menu'] -> ['IDR_MAINFRAME']) to see if everything is working. It is important that you restart HLSW that you changes take affect.
+* Find out the primary and sublanguage identifier of the language. See [http://msdn2.microsoft.com/en-us/library/ms776294.aspx here] for a complete list of supported languages.
+* <code>09-01 English (United States).cfg</code> is an empty language file and can be used as template. Copy this file to your new language file. See the previous section for more details about the file naming.
+* Start HLSW. If the file naming is correct your language should be listed at Settings -> Settings... -> Misc -> Language.
+* Now you can start translating all english text in your new language file. Simple replace all <code>undef</code> patterns by your translated string. Don't change anything else in the file. You can start translating the main menu (['Menu'] -> ['IDR_MAINFRAME']) to see if everything is working. It is important that you restart HLSW that you changes take affect.
 
 Translation Guidelines
 ============================
