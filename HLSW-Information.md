@@ -27,13 +27,5 @@ active per day: ca. 150.000 users
 Downloads since 2004: ca. 35.000.000 x (only hlsw.org-mirrors)
  We want to say thank you to all users for your support and we are pleased about every nice posting here in the wiki or in the hlsw forum.
 
-Links
------
-
--   <span class="plainlinks">\[<http://littletods.com/en/content/4-perlengkapan-bayi><span style="color:black;font-weight:normal; text-decoration:none!important; background:none!important; text-decoration:none;">Perlengkapan Bayi\]</span>
--   <span class="plainlinks">\[<http://www.saranasukses.com/outsourcing-indonesia.html><span style="color:black;font-weight:normal; text-decoration:none!important; background:none!important; text-decoration:none;">Outsourcing Indonesia\]</span>
--   <span class="plainlinks">\[<http://www.pedatimotor.com><span style="color:black;font-weight:normal; text-decoration:none!important; background:none!important; text-decoration:none;">Aksesoris Sparepart Motor\]</span>
--   <span class="plainlinks">\[<http://www.goldenfibreglass.com/product-atap-fiberglass.php><span style="color:black;font-weight:normal; text-decoration:none!important; background:none!important; text-decoration:none;">Atap Fiberglass\]</span>
-
   []: Hlsw_1_3_0_small.jpg "Hlsw_1_3_0_small.jpg"
   [ReadMe]: HLSW_ReadMe "wikilink"
