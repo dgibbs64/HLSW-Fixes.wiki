@@ -24,11 +24,11 @@ Rcon Information
 ================
 The rcon information consists of following keys. Grey keys keep internal information that are only useful for HLSW developers.
 
-```['RconProtocol']```
+```['RconProtocol'] ```
 
 The rcon protocol used.
 
-```['bRconQueue']```
+```['bRconQueue'] ```
   
 If the rcon queue is enabled HLSW waits 100ms until it sends the next rcon command.
 
